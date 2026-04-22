@@ -21,7 +21,7 @@ def sum_of_squares_of_even(even_int_list: List[int]) -> int:
     Returns:
         The sum of the squares of all even numbers in the list.
     """
-    pass
+    return sum(num * num for num in even_int_list)
 
 # Main function
 def main():
